@@ -7,7 +7,7 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/thailand/water-monitor/",
-        destination: "https://dorango-farm.com/thailand-water-monitor/",
+        destination: "https://dorango-farm.com/zoo/thailand-water-monitor/",
         permanent: true,
       },
     ];
